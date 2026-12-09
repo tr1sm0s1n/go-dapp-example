@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.28;
+pragma solidity ^0.9.0;
 
 contract Cert {
     address admin;
-    event Issued(string indexed course, uint256 id, string grade);
+    event Issued(string course, uint256 id, string grade);
 
     constructor() {
         admin = msg.sender;
